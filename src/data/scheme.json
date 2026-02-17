@@ -1,0 +1,574 @@
+{
+  "success": "1",
+  "result": [
+    {
+      "mf_schemes": [
+        {
+          "scheme_id": 955,
+          "scheme_name": "ICICI Prudential Retirement Fund - Pure Equity Plan - Growth",
+          "scheme_code": "IC3287-GR",
+          "isin": "INF109KC1TQ6",
+          "min_lumpsum_amount": 5000,
+          "benchmark_index_name": "NIFTY 500 TRI",
+          "category_id": 1,
+          "category_name": "Equity",
+          "sub_category_name": "Flexi Cap",
+          "amc_name": "ICICI Prudential Asset Management Company Limited",
+          "amc_code": "ICICIPrudentialMutualFund_MF",
+          "amc_color_codes": "#F5B999",
+          "amc_id": 22,
+          "amc_address1": "One BKC ,  A Wing ,",
+          "amc_phone": "",
+          "amc_full_name": "ICICIPrudentialMutualFund",
+          "amc_address2": "13th Floor, Bandra Kurla Complex,",
+          "amc_address3": "",
+          "amc_address4": "Mumbai",
+          "amc_address5": "400051",
+          "aum_value": "1642.46Cr",
+          "nav_date": "2026-02-06T00:00:00.000Z",
+          "nav_value": 34,
+          "nav_change_percentage": "",
+          "min_investment": 5000,
+          "one_year_return": 16.56,
+          "investor_rating": "",
+          "investor_rating_text": "",
+          "weekly": 2.16,
+          "monthly": -1.31,
+          "three_month": 0.65,
+          "six_month": 6.22,
+          "three_year_return": 25.84,
+          "five_year_return": 21.44,
+          "description": "",
+          "amc_image_icons": "https://bajajcapital.s3.ap-south-1.amazonaws.com/mutual_fund/amc/icici_prudential_mutual_fund.png",
+          "lock_in_period": "1825",
+          "exit_load": "",
+          "rta": "CAMS",
+          "listing_date": "2019-02-27",
+          "plan_type": "Growth",
+          "min_sip_amount": 100,
+          "fund_rating": "5",
+          "colour_name": "Very High",
+          "scheme_sip_freequency": "DAILY",
+          "riskometer_value": "Very High",
+          "scheme_objective": "The scheme seeks to generate long-term capital appreciation and income generation to investors from a portfolio that is predominantly invested in equity and equity related securities.",
+          "minimum_amount": 100,
+          "scheme_type_ai": "retirement",
+          "scheme_description_ai": "Pure equity retirement plan targeting long-term capital appreciation.",
+          "bajaj_amc_id": 14,
+          "purchase_allowed": "Y",
+          "sip_flag": "Y",
+          "is_index_fund": 0,
+          "is_etf_fof_fund": 0,
+          "first_name": "Rajeev",
+          "last_name": "Thakkar",
+          "start_date": "2017-09-01",
+          "end_date": "2026-02-01",
+          "analytics_data": {
+            "beta": "1.08",
+            "alpha": "6.28",
+            "pescore": "32.35253919",
+            "plan_id": 39053,
+            "treynor": "15.76",
+            "rsquared": "0.91",
+            "isin_code": "INF109KC1TQ6",
+            "as_on_date": "2026-01-31",
+            "Drawdown_1Y": "23.35",
+            "Drawdown_3Y": "52.60",
+            "sharpe_ratio": "1.17",
+            "sortino_ratio": "1.71",
+            "DividendYield_1Y": "",
+            "DividendYield_3Y": "",
+            "information_ratio": "1.59",
+            "standard_deviation": "14.51"
+          },
+          "expense_ratio": 2.13,
+          "sip_returns": [
+            {
+              "month": "3M",
+              "percentage": "8.38"
+            },
+            {
+              "month": "6M",
+              "percentage": "9.70"
+            },
+            {
+              "month": "1Y",
+              "percentage": "17.26"
+            },
+            {
+              "month": "3Y",
+              "percentage": "19.34"
+            },
+            {
+              "month": "MAX",
+              "percentage": "22.05"
+            }
+          ],
+          "lumpsum_return": [
+            {
+              "month": "3M",
+              "percentage": 0.65
+            },
+            {
+              "month": "6M",
+              "percentage": 6.22
+            },
+            {
+              "month": "1Y",
+              "percentage": 16.56
+            },
+            {
+              "month": "3Y",
+              "percentage": 25.84
+            },
+            {
+              "month": "MAX",
+              "percentage": 19.26
+            }
+          ],
+          "is_user_wishlist_added": 0,
+          "is_user_cart_added": 0,
+          "frequency_details": [
+            {
+              "id": 7578,
+              "scheme_code": "IC3287-GR",
+              "sip_frequency": "DAILY",
+              "sip_minimum_gap": 0,
+              "sip_maximum_gap": 100,
+              "sip_installment_gap": 0,
+              "sip_minimum_installment_amount": 100,
+              "sip_maximum_installment_amount": 999999999,
+              "sip_minimum_installment_numbers": 6,
+              "sip_maximum_installment_numbers": 9999,
+              "created_on": 1762431681571,
+              "modified_on": 1770436891643,
+              "mf_scheme_id": 955
+            },
+            {
+              "id": 7579,
+              "scheme_code": "IC3287-GR",
+              "sip_frequency": "MONTHLY",
+              "sip_minimum_gap": 0,
+              "sip_maximum_gap": 60,
+              "sip_installment_gap": 0,
+              "sip_minimum_installment_amount": 100,
+              "sip_maximum_installment_amount": 999999999,
+              "sip_minimum_installment_numbers": 6,
+              "sip_maximum_installment_numbers": 480,
+              "created_on": 1762431681657,
+              "modified_on": 1770436891643,
+              "mf_scheme_id": 955
+            },
+            {
+              "id": 7580,
+              "scheme_code": "IC3287-GR",
+              "sip_frequency": "QUARTERLY",
+              "sip_minimum_gap": 0,
+              "sip_maximum_gap": 90,
+              "sip_installment_gap": 0,
+              "sip_minimum_installment_amount": 5000,
+              "sip_maximum_installment_amount": 999999999,
+              "sip_minimum_installment_numbers": 4,
+              "sip_maximum_installment_numbers": 160,
+              "created_on": 1762431681700,
+              "modified_on": 1770436891643,
+              "mf_scheme_id": 955
+            }
+          ],
+          "mf_sector_details": [
+            {
+              "sector_code": 12195,
+              "isin": "INF109KC1TQ6",
+              "sector_name": "Materials",
+              "percentage_assets": 26.31
+            },
+            {
+              "sector_code": 12118,
+              "isin": "INF109KC1TQ6",
+              "sector_name": "Financial",
+              "percentage_assets": 18.24
+            },
+            {
+              "sector_code": 12267,
+              "isin": "INF109KC1TQ6",
+              "sector_name": "Technology",
+              "percentage_assets": 11.51
+            },
+            {
+              "sector_code": 11924,
+              "isin": "INF109KC1TQ6",
+              "sector_name": "Consumer Discretionary",
+              "percentage_assets": 10.69
+            },
+            {
+              "sector_code": 11964,
+              "isin": "INF109KC1TQ6",
+              "sector_name": "Industrials",
+              "percentage_assets": 9.92
+            },
+            {
+              "sector_code": 12230,
+              "isin": "INF109KC1TQ6",
+              "sector_name": "Real Estate",
+              "percentage_assets": 5
+            },
+            {
+              "sector_code": 12156,
+              "isin": "INF109KC1TQ6",
+              "sector_name": "Healthcare",
+              "percentage_assets": 3.18
+            },
+            {
+              "sector_code": 12040,
+              "isin": "INF109KC1TQ6",
+              "sector_name": "Diversified",
+              "percentage_assets": 2.51
+            },
+            {
+              "sector_code": 12079,
+              "isin": "INF109KC1TQ6",
+              "sector_name": "Energy & Utilities",
+              "percentage_assets": 2.03
+            },
+            {
+              "sector_code": 12001,
+              "isin": "INF109KC1TQ6",
+              "sector_name": "Consumer Staples",
+              "percentage_assets": 1.53
+            }
+          ],
+          "latest_nav": 34,
+          "latest_nav_date": "2026-02-06",
+          "per_day_nav": "0.0100",
+          "per_day_nav_percentage": "0.03",
+          "nav_json": [
+            {
+              "nav": 10.01,
+              "nav_date": "2019-02-28"
+            },
+            {
+              "nav": 10.01,
+              "nav_date": "2019-03-01"
+            },
+            {
+              "nav": 10.06,
+              "nav_date": "2019-03-05"
+            },
+            {
+              "nav": 10.1,
+              "nav_date": "2019-03-06"
+            },
+            {
+              "nav": 10.08,
+              "nav_date": "2019-03-07"
+            },
+            {
+              "nav": 10.08,
+              "nav_date": "2019-03-08"
+            },
+            {
+              "nav": 10.16,
+              "nav_date": "2019-03-11"
+            },
+            {
+              "nav": 10.22,
+              "nav_date": "2019-03-12"
+            },
+            {
+              "nav": 10.17,
+              "nav_date": "2019-03-13"
+            },
+            {
+              "nav": 10.19,
+              "nav_date": "2019-03-14"
+            },
+            {
+              "nav": 10.24,
+              "nav_date": "2019-03-15"
+            },
+            {
+              "nav": 10.23,
+              "nav_date": "2019-03-18"
+            },
+            {
+              "nav": 10.28,
+              "nav_date": "2019-03-19"
+            },
+            {
+              "nav": 10.27,
+              "nav_date": "2019-03-20"
+            },
+            {
+              "nav": 10.27,
+              "nav_date": "2019-03-22"
+            },
+            {
+              "nav": 10.21,
+              "nav_date": "2019-03-25"
+            },
+            {
+              "nav": 10.29,
+              "nav_date": "2019-03-26"
+            },
+            {
+              "nav": 10.25,
+              "nav_date": "2019-03-27"
+            },
+            {
+              "nav": 10.34,
+              "nav_date": "2019-03-28"
+            },
+            {
+              "nav": 10.41,
+              "nav_date": "2019-03-29"
+            },
+            {
+              "nav": 10.41,
+              "nav_date": "2019-03-31"
+            },
+            {
+              "nav": 10.45,
+              "nav_date": "2019-04-01"
+            },
+            {
+              "nav": 10.47,
+              "nav_date": "2019-04-02"
+            },
+            {
+              "nav": 10.38,
+              "nav_date": "2019-04-03"
+            },
+            {
+              "nav": 10.37,
+              "nav_date": "2019-04-04"
+            },
+            {
+              "nav": 10.41,
+              "nav_date": "2019-04-05"
+            },
+            {
+              "nav": 10.39,
+              "nav_date": "2019-04-08"
+            },
+            {
+              "nav": 10.44,
+              "nav_date": "2019-04-09"
+            },
+            {
+              "nav": 10.37,
+              "nav_date": "2019-04-10"
+            },
+            {
+              "nav": 10.36,
+              "nav_date": "2019-04-11"
+            },
+            {
+              "nav": 10.38,
+              "nav_date": "2019-04-12"
+            },
+            {
+              "nav": 10.41,
+              "nav_date": "2019-04-15"
+            },
+            {
+              "nav": 10.45,
+              "nav_date": "2019-04-16"
+            },
+            {
+              "nav": 10.4,
+              "nav_date": "2019-04-18"
+            },
+            {
+              "nav": 10.34,
+              "nav_date": "2019-04-22"
+            },
+            {
+              "nav": 10.3,
+              "nav_date": "2019-04-23"
+            },
+            {
+              "nav": 10.39,
+              "nav_date": "2019-04-24"
+            },
+            {
+              "nav": 10.34,
+              "nav_date": "2019-04-25"
+            },
+            {
+              "nav": 10.4,
+              "nav_date": "2019-04-26"
+            },
+            {
+              "nav": 10.38,
+              "nav_date": "2019-04-30"
+            },
+            {
+              "nav": 10.35,
+              "nav_date": "2019-05-02"
+            },
+            {
+              "nav": 10.38,
+              "nav_date": "2019-05-03"
+            },
+            {
+              "nav": 10.34,
+              "nav_date": "2019-05-06"
+            },
+            {
+              "nav": 10.27,
+              "nav_date": "2019-05-07"
+            },
+            {
+              "nav": 10.17,
+              "nav_date": "2019-05-08"
+            },
+            {
+              "nav": 10.13,
+              "nav_date": "2019-05-09"
+            },
+            {
+              "nav": 10.13,
+              "nav_date": "2019-05-10"
+            },
+            {
+              "nav": 10,
+              "nav_date": "2019-05-13"
+            },
+            {
+              "nav": 10.09,
+              "nav_date": "2019-05-14"
+            },
+            {
+              "nav": 10.02,
+              "nav_date": "2019-05-15"
+            },
+            {
+              "nav": 10.08,
+              "nav_date": "2019-05-16"
+            },
+            {
+              "nav": 10.13,
+              "nav_date": "2019-05-17"
+            },
+            {
+              "nav": 10.42,
+              "nav_date": "2019-05-20"
+            },
+            {
+              "nav": 10.29,
+              "nav_date": "2019-05-21"
+            },
+            {
+              "nav": 10.35,
+              "nav_date": "2019-05-22"
+            },
+            {
+              "nav": 10.34,
+              "nav_date": "2019-05-23"
+            },
+            {
+              "nav": 10.52,
+              "nav_date": "2019-05-24"
+            },
+            {
+              "nav": 10.63,
+              "nav_date": "2019-05-27"
+            },
+            {
+              "nav": 10.64,
+              "nav_date": "2019-05-28"
+            },
+            {
+              "nav": 10.55,
+              "nav_date": "2019-05-29"
+            },
+            {
+              "nav": 10.59,
+              "nav_date": "2019-05-30"
+            },
+            {
+              "nav": 10.6,
+              "nav_date": "2019-05-31"
+            },
+            {
+              "nav": 10.68,
+              "nav_date": "2019-06-03"
+            },
+            {
+              "nav": 10.64,
+              "nav_date": "2019-06-04"
+            },
+            {
+              "nav": 10.52,
+              "nav_date": "2019-06-06"
+            },
+            {
+              "nav": 10.55,
+              "nav_date": "2019-06-07"
+            },
+            {
+              "nav": 10.6,
+              "nav_date": "2019-06-10"
+            },
+            {
+              "nav": 10.61,
+              "nav_date": "2019-06-11"
+            },
+            {
+              "nav": 10.56,
+              "nav_date": "2019-06-12"
+            },
+            {
+              "nav": 10.58,
+              "nav_date": "2019-06-13"
+            },
+            {
+              "nav": 10.51,
+              "nav_date": "2019-06-14"
+            },
+            {
+              "nav": 10.42,
+              "nav_date": "2019-06-17"
+            },
+            {
+              "nav": 10.46,
+              "nav_date": "2019-06-18"
+            },
+            {
+              "nav": 10.41,
+              "nav_date": "2019-06-19"
+            },
+            {
+              "nav": 10.53,
+              "nav_date": "2019-06-20"
+            },
+            {
+              "nav": 10.49,
+              "nav_date": "2019-06-21"
+            },
+            {
+              "nav": 10.5,
+              "nav_date": "2019-06-24"
+            },
+            {
+              "nav": 10.55,
+              "nav_date": "2019-06-25"
+            },
+            {
+              "nav": 10.63,
+              "nav_date": "2019-06-26"
+            },
+            {
+              "nav": 10.64,
+              "nav_date": "2019-06-27"
+            },
+            {
+              "nav": 10.62,
+              "nav_date": "2019-06-28"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
